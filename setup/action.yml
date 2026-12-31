@@ -1,0 +1,8 @@
+name: Set up Notation with AWS Signer
+description: Install the Notation CLI with the AWS Signer plugin on a Debian or Ubuntu runner.
+runs:
+  using: composite
+  steps:
+    - name: Install Notation with the AWS Signer plugin
+      shell: bash
+      run: '"$GITHUB_ACTION_PATH/install-notation.sh"'
